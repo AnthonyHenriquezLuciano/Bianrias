@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "BinaryQuant Market Bridge",
+  "version": "0.2.0",
+  "description": "Puente local de cotizaciones observadas, sin ejecutar órdenes.",
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "bridge.js"
+  },
+  "action": {
+    "default_title": "Vincular BinaryQuant / conectar OlympTrade"
+  }
+}
